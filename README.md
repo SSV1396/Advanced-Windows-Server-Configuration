@@ -3,14 +3,15 @@ Advanced Windows Server configuration project demonstrating Active Directory, Do
 ## Introduction
 This project demonstrates the configuration and management of an Advanced Windows Server Environment for enterprise IT infrastructure. The objective was to design a secure, fault-tolerant, and efficient network environment that replicates real-world corporate setups.
 The environment is built with:
-Active Directory (AD): To centralize user and computer management.
-Domain Controllers (DCs): For redundancy and authentication.
-Workstations: Joined to the domain for centralized policy enforcement.
-Storage Solutions (RAID, Storage Pools, Deduplication): For resilience and space optimization.
-File Services (DFS, SMB Shares, Quotas, Screens): For collaboration and controlled data usage.
-DNS & DHCP: To automate IP addressing and name resolution.
-VPN & Network Policies: For secure remote access and controlled access windows.
-Group Policy Objects (GPOs): To enforce security policies like password complexity and login restrictions.
+- Active Directory (AD): To centralize user and computer management.
+- Domain Controllers (DCs): For redundancy and authentication.
+- Workstations: Joined to the domain for centralized policy enforcement.
+- Storage Solutions (RAID, Storage Pools, Deduplication): For resilience and space optimization.
+- File Services (DFS, SMB Shares, Quotas, Screens): For collaboration and controlled data usage.
+- DNS & DHCP: To automate IP addressing and name resolution.
+- VPN & Network Policies: For secure remote access and controlled access windows.
+- Group Policy Objects (GPOs): To enforce security policies like password complexity and login restrictions.</br>
+
 By combining these components, the project mimics the IT backbone of a small to mid-sized organization, preparing it for scalability, high availability, and security compliance.
 
 1 – Initial Domain Setup on Server-1
