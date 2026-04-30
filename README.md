@@ -1,4 +1,4 @@
-# Advanced Windows Server Configuration
+# Enterprise Windows Server Infrastructure
 
 This repository showcases an enterprise-style Windows Server administration lab. The project demonstrates Active Directory, domain controllers, DNS, DHCP, file services, DFS, storage resiliency, VPN access, Network Policy Server, and Group Policy controls.
 
